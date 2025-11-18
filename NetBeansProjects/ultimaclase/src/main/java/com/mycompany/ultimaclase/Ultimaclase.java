@@ -15,12 +15,12 @@ public static void main (String[] args){
 
     double nota;
     
-    System.out.println("ingrese la nota santiago ");
+    System.out.println("ingrese la nota leidy ");
     
     Scanner capturanota = new Scanner(System.in);
     nota = capturanota.nextDouble();
     
-    System.out.println("la nota de santiago fue;" + nota );
+    System.out.println("la nota de leidy fue;" + nota );
 
         if (nota > 3.0) {
             System.out.println("¡Aprobó la materia! ");
@@ -74,7 +74,7 @@ public static void main (String[] args){
         
         }
 
-  System.out.println("el estado civil de santiago es " + estadocivil);
+  System.out.println("el estado civil de leidy1 es " + estadocivil);
   
   
   
